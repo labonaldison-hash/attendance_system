@@ -1,0 +1,22 @@
+# Build output
+release/
+debug/
+*.exe
+*.o
+*.moc
+moc_predefs.h
+Makefile
+Makefile.Release
+Makefile.Debug
+.qmake.stash
+
+# MSYS2 toolchain (too large for git)
+msys2/
+
+# Database
+*.db
+
+# Scripts (optional - keep if you want build/run scripts)
+# build.bat
+# run.bat
+# fix_moc.ps1
